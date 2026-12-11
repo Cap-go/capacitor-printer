@@ -128,8 +128,6 @@ await Printer.printWebView({
 });
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -139,6 +137,8 @@ await Printer.printWebView({
 - [`@capgo/capacitor-pdf-generator`](https://github.com/Cap-go/capacitor-pdf-generator) ([docs](https://capgo.app/docs/plugins/pdf-generator/)) — Generate PDF files with `capacitor-pdf-generator` or print HTML/PDFs directly with `capacitor-printer`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 

@@ -130,6 +130,16 @@ await Printer.printWebView({
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-file-opener`](https://github.com/Cap-go/capacitor-file-opener) ([docs](https://capgo.app/docs/plugins/file-opener/)) — Native AirPrint / Android PrintManager printing for PDFs, HTML, images, base64, and WebViews. Print counterpart to `capacitor-pdf-generator` and `capacitor-pdf-viewer`.
+- [`@capgo/capacitor-pdf-generator`](https://github.com/Cap-go/capacitor-pdf-generator) ([docs](https://capgo.app/docs/plugins/pdf-generator/)) — Generate PDF files with `capacitor-pdf-generator` or print HTML/PDFs directly with `capacitor-printer`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`printBase64(...)`](#printbase64)
